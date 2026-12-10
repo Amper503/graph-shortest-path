@@ -1,3 +1,7 @@
 __pycache__/
 .venv/
 *.pyc
+.vs/
+x64/
+Debug/
+Release/
